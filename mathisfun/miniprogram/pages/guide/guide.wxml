@@ -1,0 +1,33 @@
+<!--pages/guide/guide.wxml-->
+<view class="container">
+
+  <view class="unit">
+
+    <text class="text1">积分能做什么？</text>
+    <text class="text2">积分可以解锁小程序中更多功能，例如在闯关模式中兑换抵消一次错题的机会，小组练习解锁更多人数，解锁个人成绩分析等。</text>
+
+    <text class="text1">如何赚取积分？</text>
+    <text class="text2">可通过每日练习/闯关/错题重做/达成成就等方式赚取积分。\n
+    *通过非正常手段获取积分的奖励会被收回，严重者会进行封号。
+    </text>
+
+    <text class="text1">每日练习奖励</text>
+    <text class="text2">练习题目可获得20积分，每日上限5次。</text>
+
+    <text class="text1">闯关模式奖励</text>
+    <text class="text2">首次成功完成任意一个关卡闯关均可获得500积分。</text>
+
+    <text class="text1">错题复习奖励</text>
+    <text class="text2">每次重新挑战错题均可获得2积分。</text>
+
+    <text class="text1">小组练习奖励</text>
+    <text class="text2">每次在小组练习中获胜即可获得30积分。</text>
+
+    <text class="text1">成就达成奖励</text>
+    <text class="text2">每达成一个成就即可获得40积分。</text>
+
+  </view>
+
+</view>
+
+

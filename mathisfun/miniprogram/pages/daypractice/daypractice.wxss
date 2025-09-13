@@ -1,0 +1,101 @@
+/* pages/daily/daily.wxss */
+page{
+  background-color: #EDF7DE;
+}
+
+.head-bg{
+  width: 748rpx;
+  height: 1250rpx;
+  background-image: url('https://636c-cloud1-5g77rsxlce59b20c-1321527495.tcb.qcloud.la/back5.jpg');
+  background-size: 100% 100%;
+}
+
+/*年级选择器*/
+/*文字*/
+.parilin {
+  display: flex;
+  margin: 50rpx 10rpx 0 20rpx;
+  margin-bottom: 15rpx;
+  justify-content: space-between;
+}
+.parilin1 {
+  display: flex;
+  margin: 50rpx 10rpx 0 20rpx;
+  margin-bottom: 15rpx;
+  text-align: right;
+  justify-content: center;
+}
+
+.daily_text{
+  font-size: 60rpx;
+  font-weight: bolder;
+  color: #041600;
+
+}
+
+.daily_text1{
+  /* width:155%; */
+  font-size: 35rpx;
+  font-weight: bolder;
+  color: #0a2e03;
+}
+
+.send_back {
+  margin-right: 5%;
+  border-radius: 5px;
+}
+.picker{
+  font-size: 35rpx;
+  color: #0a2e03;
+  font-weight: bolder;
+}
+/**/
+.content1{
+  margin-top: 40rpx;
+}
+/*题式*/
+.text{
+  background-color: rgba(255, 255, 255, 0.651);
+  width: 520rpx;
+  padding: 50rpx;
+  /* text-align: center; */
+  border-radius: 5%;
+  margin-top: 30rpx;
+  margin-left: 60rpx; 
+  box-shadow: 2rpx 2rpx 12rpx 2rpx #79797925;
+  font-size: 35rpx;
+  font-weight: bolder;
+  color:#005341;
+}
+
+/*数量框*/
+.choosenumbox{
+  display: flex;
+  border-radius: 10rpx;
+  border: 0rpx solid #cfcfcf;
+  margin-right: 5%;
+  border-radius: 5px;
+}
+.choosenumbox view{
+  display: flex;
+  justify-content: center;
+  width: 50rpx;
+  height: 50rpx;
+}
+.del{
+  font-size: 36rpx;
+  color: #616161;
+}
+.add{
+font-size: 36rpx;
+ color: #616161;
+}
+.num{
+  border-left:1rpx solid #cfcfcf;
+  border-right: 1rpx solid #cfcfcf;
+}
+.num input{
+  font-size: 36rpx;
+  color: #147700;
+  text-align: center;
+}

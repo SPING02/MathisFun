@@ -1,0 +1,50 @@
+<!--pages/daily/daily.wxml-->
+<view class="head-bg">
+  <!--年级选择-->
+  <view class="parilin">
+    <view class="daily_text">◕ 每日练习</view>
+    <!--选择-->
+    
+  </view>
+  <view class="parilin1">
+  <picker class="send_back" mode="selector" value="{{index}}" range="{{array}}" bindchange="bindPickerChange">
+      <view class="picker">当前选择：{{array[index]}}</view>
+    </picker>
+  </view>
+  <!--题数-->
+  <view class="parilin1">
+    <view class="daily_text1">题数</view>
+    <view class="choosenumbox">  
+      <view class="del" data-type="1" bindtap="countNum">-</view>
+      <view class="num">
+        <input type="number" bindblur="checkNum" bindinput="getInputNum" value="{{num}}"></input>
+      </view>
+      <view class="add" data-type="2" bindtap="countNum">+</view>
+    </view>
+  </view>
+
+  <!--题式-->
+  <view>
+    <view class="text" bindtap="startpractise4">
+      <text>加法</text>
+    </view>
+    <view class="text" bind:tap="startpractise5">
+      <text>减法</text>
+    </view>
+
+    <block wx:if="{{index > 1}}">
+
+    <view class="text" bind:tap="startpractise6">
+      <text>乘法</text>
+    </view>
+    <view class="text" bind:tap="startpractise7">
+      <text>除法</text>
+    </view>
+
+  </block>
+
+    <view class="text" bind:tap="startpractise8">
+      <text>综合</text>
+    </view><!--combinationbutton-->
+  </view><!--type-->
+</view><!--container-->

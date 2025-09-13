@@ -1,0 +1,44 @@
+/* pages/ans/ans.wxss */
+page{
+  background-color: #EDF7DE;
+  padding-top: 40rpx;
+}
+
+.head-bg{
+  width: 748rpx;
+  height: 1250rpx;
+  background-image: url('https://636c-cloud1-5g77rsxlce59b20c-1321527495.tcb.qcloud.la/back5.jpg');
+  background-size: 100% 100%;
+}
+.title{
+  font-size: 70rpx;
+  font-weight: bolder;
+  color: rgb(13, 51, 15);
+  margin-bottom: 20rpx;
+  margin-left: 30rpx;
+}
+
+.text{
+  background-color: rgba(255, 255, 255, 0.568);
+  width: 70%;
+  min-height: 480rpx;
+  padding: 50rpx;
+  /* text-align: center; */
+  border-radius: 5%;
+  margin-top: 30rpx;
+  margin-left: 60rpx; 
+  box-shadow: 2rpx 2rpx 12rpx 2rpx #79797925;
+}
+
+.list-title {
+  margin-left:5%;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn{
+  color:darkolivegreen;
+  background-color: darkseagreen;
+}

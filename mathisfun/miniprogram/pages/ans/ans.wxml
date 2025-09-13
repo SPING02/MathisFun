@@ -1,0 +1,21 @@
+<!--pages/ans/ans.wxml-->
+<view class="head-bg">
+  <view class="title">
+  答案解析
+  </view>
+  <view class="text">
+    <view wx:for="{{total}}" wx:for-index="index1" wx:for-item="item1">
+      <!-- 用 block 标签包装每一行 -->
+      <block wx:for="{{ifcorrect}}" wx:for-index="index2" wx:for-item="item2">
+        <!-- 只在同一序列时展示 -->
+        <view wx:if="{{index1 == index2}}">
+          <text wx:if="{{item2 == false}}">{{item1}}</text>
+        </view>
+      </block>
+    </view>
+  </view>
+  <view class="list-title">
+    <view style="font-size: 35rpx;margin: 20rpx;color: rgb(8, 71, 24);font-weight: bolder;">快乐学习✿</view>
+    <button size="mini" class="btn" bindtap="goback">返回</button>
+  </view>
+</view>

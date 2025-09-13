@@ -1,0 +1,84 @@
+<!--pages/me/me.wxml-->
+
+<view class="head-bg">
+
+<block wx:if="{{!userInfo}}">
+  <!-- 登录区域 -->
+  <view class="login-container">
+    <image src="images/me_7.png" class="contact-filled" mode="widthFix"></image>
+    <button class="btn-login" bindtap="login">一键登录</button>
+    <text class="tip-text">Math is fun!</text>
+  </view>
+</block>
+
+<block wx:else>
+  <view class="container">
+  
+    <view class="unit">
+      <image src="{{userInfo.avatarUrl}}" class="circle"></image>
+
+      <view class="unit4">
+      <text class="textuser">{{userInfo.nickName}}</text>  
+      <text class="text5" bind:tap="gotopoint">我的积分：{{member.totalPoints}}</text>
+      </view>
+      
+    </view>
+
+    <view class="unit2">
+
+      <text class="text3">我的功能</text>
+
+      <view class="unit3">
+
+        <button id="allbtn1" hover-class="none" bind:tap="gotohistory">
+          <image src="images/me_1.png" class="img"></image>
+          <text class="text2">练习历史</text>
+        </button>
+
+        <button id="allbtn1" hover-class="none" bind:tap="gotoachievement">
+          <image src="images/me_2.png" class="img"></image>
+          <text class="text2">成就达成</text>
+        </button>
+
+        <button id="allbtn1" hover-class="none" bind:tap="gotopoint">
+          <image src="images/me_3.png" class="img"></image>
+          <text class="text2">我的积分</text>
+        </button>
+
+        <button id="allbtn1" hover-class="none" bind:tap="gotodatas">
+          <image src="images/me_4.png" class="img"></image>
+          <text class="text2">我的数据</text>
+        </button>
+
+        <button id="allbtn1" hover-class="none" bind:tap="gotoabout">
+          <image src="images/me_5.png" class="img"></image>
+          <text class="text2">关于我们</text>
+        </button>
+
+        <button id="allbtn1" hover-class="none" open-type="contact">
+          <image src="images/me_6.png" class="img"></image>
+          <text class="text2">联系客服</text>
+        </button>
+
+
+        <view class="allbtn"><text class="text4">一一一一</text></view>  <!--使图标对齐-->
+        <view class="allbtn"><text class="text4">一一一一</text></view>
+      
+      </view>
+
+    </view>
+
+    
+  </view>
+
+  <swiper indicator-dots autoplay interval="3500" circular class="swiper">
+    <swiper-item wx:for="{{imageList}}" class="what">
+    <image src="{{item}}" class="pic"></image>
+    </swiper-item>
+  </swiper>
+
+
+</block>
+
+
+</view>

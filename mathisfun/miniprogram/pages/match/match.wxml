@@ -1,0 +1,50 @@
+<!--pages/match/match.wxml-->
+<view class="head-bg">
+<view class="userinfo">
+  <view class="left">
+    <view class="left-avatar">
+      <image src="{{userInfo.avatarUrl}}" class="left-avatar__img" />
+      <text class="left-nickName one-line-text">{{userInfo.nickName}}</text>
+    </view>
+  </view><!--left end-->
+
+  <text class="vs">vs</text>
+
+  <view class="right">
+    <view class="right-avatar">
+      <text class="right-nickName one-line-text">{{userInfo2.nickName}}</text>
+      <image src="{{userInfo2.avatarUrl}}" class="right-avatar__img" />
+    </view>
+    
+  </view><!--right end-->
+</view><!--userInfo end-->
+
+<!--练习题-->
+<view>
+  <text style="margin-left: 30rpx;font-size: 40rpx;">{{current}}/{{prenum}}</text>
+  <!--题目-->
+  <view>
+    <view class="text">
+      <text>{{currentProblem}}?</text>
+    </view>
+  </view>
+  <!--答案输入框-->
+  <view class='input_view'>
+      <view class='input_box'>
+        <text class='content'>{{content}}</text>
+        <view class='className'></view>
+      </view>
+  </view>
+  <!--键盘-->
+  <view class='keyboard'>
+      <view class='key_box'>
+          <text class='keys {{index%3==0&&"border0"}} {{(index==9||index==11)}}' wx:for='{{KeyboardKeys}}' wx:key='this' catchtap='keyTap' data-keys='{{item}}'>{{item}}</text>
+      </view>
+  </view>
+  <!--确认-->
+  <view>
+    <button style="size:mini; margin-top:85%; background-color: rgb(104, 88, 81);color: whitesmoke;font-size: 40rpx;" bindtap="submit">确认</button>
+  </view>
+</view>
+
+</view>

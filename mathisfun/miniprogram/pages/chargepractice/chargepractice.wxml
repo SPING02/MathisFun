@@ -1,0 +1,31 @@
+<!--pages/chargepractice/chargepractice.wxml-->
+<view class="head-bg">
+  <view class="show">
+    <text style="margin-left: 3%;color: white;margin-top: 50rpx;">{{current}}/30</text>
+    <text style="margin-right: 3%;color: white;margin-top: 50rpx;">倒计时：{{second}} s</text>
+  </view>
+  
+  <!--题目-->
+  <view>
+    <view class="text">
+      <text>{{currentProblem}}</text>
+    </view>
+  </view>
+  <!--答案输入框-->
+  <view class='input_view'>
+      <view class='input_box'>
+        <text class='content'>{{content}}</text>
+        <view class='className'></view>
+      </view>
+  </view>
+  <!--键盘-->
+  <view class='keyboard'>
+      <view class='key_box'>
+          <text class='keys {{index%3==0&&"border0"}} {{(index==9||index==11)}}' wx:for='{{KeyboardKeys}}' wx:key='this' catchtap='keyTap' data-keys='{{item}}'>{{item}}</text>
+      </view>
+  </view>
+  <!--确认-->
+  <view>
+  <button style="size:mini; margin-top:85%;color: white;background-color: rgb(54, 54, 54);font-size: 40rpx;" bindtap="submit" bind:tap="countdown">确认</button>
+  </view>
+</view>

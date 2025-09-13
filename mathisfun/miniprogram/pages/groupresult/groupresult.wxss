@@ -1,0 +1,66 @@
+/* pages/groupresult/groupresult.wxss */
+page{
+  background-color: #FDDF9F;
+}
+
+.head-bg{
+  width: 748rpx;
+  height: 1250rpx;
+  background-image: url('https://636c-cloud1-5g77rsxlce59b20c-1321527495.tcb.qcloud.la/back8.jpg');
+  background-size: 100% 100%;
+}
+.title{
+  font-size: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: bold;
+  text-align: center;
+  color: rgb(0, 0, 0);
+}
+.circle
+{
+    width: 140rpx;
+    height: 140rpx;
+    border-radius:50%;
+    background-color: rgb(207, 207, 207);
+    border: 15rpx double rgb(41, 41, 41);
+    align-content: center;
+}
+
+.textuser{
+  font-family: PingFang SC;
+  font-size: 35rpx;
+  width: 380rpx;
+  text-align: center;
+}
+
+.user1Info{
+  background-color: rgb(247, 230, 205);
+  width:80%;
+  height: 35%;
+  position: absolute; 
+  left: 0;
+  margin-top: 5%;
+  display: flex;
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  -webkit-filter: drop-shadow(6rpx 6rpx 6rpx rgba(0,0,0,.5));
+  filter: drop-shadow(6rpx 6rpx 6rpx rgba(0,0,0,.5));
+}
+
+.user2Info{
+  background-color: rgb(193, 207, 181);
+  width:80%;
+  height: 35%;
+  position: absolute; 
+  right: 0;
+  margin-top: 65%;
+  display: flex;
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  -webkit-filter: drop-shadow(6rpx 6rpx 6rpx rgba(0,0,0,.5));
+  filter: drop-shadow(6rpx 6rpx 6rpx rgba(0,0,0,.5));
+}
+
+.btncontainer{
+  margin-top: 120%;
+}

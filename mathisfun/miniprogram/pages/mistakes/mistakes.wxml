@@ -1,0 +1,39 @@
+<!--pages/correction/correction.wxml-->
+
+<!--title标题-->
+<view>
+  <view class="title">越挫越勇</view>
+</view>
+
+<!--content内容-->
+
+<view class="container">
+
+<view wx:for="{{history}}" wx:for-index="index" wx:for-item="item" data-id="{{item._id}}">
+<view wx:if="{{ item.mis > 0}}">
+
+  <view class="unit1">
+    <view class="unit2">
+      <text class="text2">{{item.type}} {{item.grade}}</text>
+      <text class="text3">答错{{item.mis}}题</text>
+      <text class="text3">练习日期：{{item.time_re}}</text>
+    </view>
+    <view class="unit3">
+      <view class="search_btn">
+        <button class="mini-btn" type="default" size="mini" data-id="{{item._id}}" bindtap="getanswer">
+          <text class="word">查看解析</text>
+        </button>
+      </view>
+      <view class="search_btn">
+        <button class="mini-btn" type="default" size="mini" data-id="{{item._id}}" bindtap="getredo">
+          <text class="word1">重新挑战</text>
+        </button>
+      </view>
+    </view>
+  </view>
+
+</view>
+
+</view>
+
+</view>

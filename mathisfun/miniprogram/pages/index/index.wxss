@@ -1,0 +1,82 @@
+/**index.wxss**/
+
+page {
+  background-color: #fafcf9;
+  padding-bottom: 28rpx;
+}
+
+.head-bg{
+  width: 750rpx;
+  height: 1330rpx;
+  background-image: url('https://636c-cloud1-5g77rsxlce59b20c-1321527495.tcb.qcloud.la/background.png');
+  background-size: 100% 100%;
+}
+
+.allbtn{
+  display: flex;
+  margin-top: 60rpx;
+  margin-bottom: 30rpx;
+}
+
+.circle
+{
+    width: 140rpx;
+    height: 140rpx;
+    border-radius:50%;
+    background-color: rgb(207, 207, 207);
+    border: 15rpx double rgb(41, 41, 41);
+}
+
+.textuser{
+  font-family: PingFang SC;
+  font-size: 35rpx;
+  margin-top: 45rpx;
+  margin-left: 40rpx;
+  width: 380rpx;
+}
+
+.img{
+  width: 282.1rpx;
+  height: 332.8rpx;
+  margin-left: 30rpx;
+  margin-right: 30rpx;
+  margin-bottom: 5rpx;
+  -webkit-filter: drop-shadow(10rpx 10rpx 10rpx rgba(0,0,0,.7));
+  filter: drop-shadow(10rpx 10rpx 10rpx rgba(0,0,0,.7));
+  border: 6rpx solid rgb(65, 65, 65);
+  border-radius: 20rpx;
+}
+
+
+
+.login-container {
+  height: 900rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 登录按钮的样式 */
+.btn-login {
+  width: 90%;
+  border-radius: 100px;
+  margin: 15px 0;
+  background-color: #517258;
+  color: #f8f8f8;
+}
+
+/* 图标的样式 */
+.contact-filled {
+  width: 200rpx;
+  margin-bottom: 16rpx;
+}
+
+/* 按钮下方提示消息的样式 */
+.tips-text {
+  font-size: 12px;
+  color: gray;
+}
+

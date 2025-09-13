@@ -1,0 +1,41 @@
+<!--pages/level/level.wxml-->
+<view class="head-bg">
+  <view class="title">闯关挑战赛 </view>
+  <view style="text-align: right; margin-bottom: 60rpx; ">
+    <text class="wenhao" bind:tap="showDialogBtn">第一次挑战？点我提示</text>
+  </view>
+
+  <view class="modal-mask" bindtap="hideModal" catchtouchmove="preventTouchMove" wx:if="{{showModal}}"></view>
+  <view class="modal-dialog" wx:if="{{showModal}}">
+    <view class="modal-title">闯关模式说明</view>
+    <view class="modal-content">
+      <view style="margin-bottom: 20rpx;">请注意！该模式与其他练习有很大不同，做题过程中还请注意哦~</view>
+      <view style="margin-bottom: 20rpx;">闯关挑战赛将以关卡形式解锁，成功挑战上一关才能继续挑战下一关。闯关成功，将获得超丰厚奖励！</view>
+      <view style="margin-bottom: 20rpx;">在每一关卡中，将设置相应难度的30道题，采用倒计时方式，请在限定时间内输入题目答案，系统将实时判断你的答案是否正确。如果答案错误三次，即挑战失败。</view>
+      <view>总是闯关失败怎么办？除了勤加练习外，我们为你提供了新的解决方案！在挑战失败时，可选择消耗100积分增加一次额外机会，继续闯关。</view>
+      <view></view>
+    </view>
+    <view class="modal-footer">
+      <view class="btn-confirm" bindtap="onConfirm" data-status="confirm">我已知晓</view>
+    </view>
+  </view>
+
+
+  
+
+  <!--difficulty-->
+  <view>
+    <button id="choose" disabled="{{disable1}}" bind:tap="getpractise1" hover-class="button-hover">
+      简单
+    </button>
+    <button id="choose" disabled="{{disable2}}" bind:tap="getpractise2" hover-class="button-hover">
+      普通
+    </button>
+    <button id="choose" disabled="{{disable3}}" bind:tap="getpractise3" hover-class="button-hover">
+      困难
+    </button>
+    <button id="choose" disabled="{{disable4}}" bind:tap="getpractise4" hover-class="button-hover">
+      地狱
+    </button>
+  </view>
+</view>

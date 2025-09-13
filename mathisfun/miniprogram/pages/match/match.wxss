@@ -1,0 +1,195 @@
+/* pages/match/match.wxss */
+page{
+  background-color: #FDDF9F;
+}
+
+.head-bg{
+  width: 748rpx;
+  height: 1250rpx;
+  background-image: url('https://636c-cloud1-5g77rsxlce59b20c-1321527495.tcb.qcloud.la/back8.jpg');
+  background-size: 100% 100%;
+}
+
+
+/* 用户部分 */
+.userinfo {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24rpx;
+  position: relative;
+  background-color: rgba(193, 234, 251, 1);
+  border-radius: 100rpx;
+  margin-bottom: 30rpx;
+}
+/* vs 字眼 */
+.vs{
+  position: absolute;
+  left: 43%;
+  top: 14%;
+  font-size: 40rpx;
+  width: 100rpx;
+  height: 100rpx;
+  text-align: center;
+  line-height: 100rpx;
+  border-radius: 50%;
+  border: 3px solid yellow;
+}
+
+.left, .right {
+  display: flex;
+  justify-content: space-between;
+  /* position: relative; */
+  max-width: 375rpx;
+}
+
+.left-avatar,
+.right-avatar {
+  width: 310rpx;
+  height: 140rpx;
+  /* position: absolute; */
+}
+.left-avatar__img,
+.right-avatar__img {
+  width: 124rpx;
+  height: 124rpx;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-62rpx);
+}
+.left-avatar__img {
+  left: 25rpx;
+}
+.right-avatar__img {
+  right: 25rpx;
+}
+
+.text-left{
+  position: absolute;
+  bottom: 25rpx;
+  left: 26%;
+  color: rgba(255,255,255,1)
+}
+
+.text-right{
+  position: absolute;
+  bottom: 25rpx;
+  right: 26%;
+  color: rgba(255,255,255,1)
+}
+
+.left-nickName,
+.right-nickName {
+  height: 100rpx;
+  font-size: 28rpx;
+  font-weight: bolder;
+  color: rgb(8, 23, 109);
+  margin-top: 152rpx;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+.left-nickName {
+  margin-left: 160rpx;
+}
+
+.right-nickName {
+  padding-left: 30rpx;
+  /* text-align: right; */
+}
+
+/*题目style*/
+.text{
+  background-color: rgba(255, 255, 255, 0.925);
+  width: 85%;
+  padding: 35rpx;
+  /* text-align: center; */
+  border-radius: 10rpx;
+  margin-top: 60rpx;
+  margin-left: 3%; 
+  text-align: center;
+  font-size: 50rpx;
+  font-weight: bolder;
+  box-shadow: 2rpx 2rpx 12rpx 2rpx #79797925;
+  -webkit-filter: drop-shadow(2rpx 2rpx 2rpx rgba(8, 49, 10, 0.5));
+  filter: drop-shadow(2rpx 2rpx 2rpx rgba(8, 49, 10, 0.5));
+}
+
+/*输入框*/
+.input_view{
+  width: 95%;
+  height: 30rpx;
+  background: rgba(255, 255, 255, 0.925);
+  margin: 25rpx auto; 
+  margin-top: 35rpx;
+  border-radius: 10rpx;
+  padding: 60rpx;
+  padding-bottom: 105rpx;
+  box-sizing: border-box;
+  -webkit-filter: drop-shadow(4rpx 4rpx 4rpx rgba(0,0,0,.5));
+  filter: drop-shadow(4rpx 4rpx 4rpx rgba(0,0,0,.5));
+
+}
+/*白白色那个框框*/
+.input_box{
+  /* background: #ffc; */
+  display: flex;
+  padding: 20rpx 0;
+  height: 30rpx;
+  border-bottom: 1px solid #e0e0e0;
+}
+/*输入文字*/
+.content{
+  font-size: 60rpx;
+  line-height: 80%;
+  font-weight: bold;
+  color: #0a2e03;
+}
+/*光标*/
+.className{ 
+  width: 6rpx;
+  height: 190%;
+  background: #666;
+  border-radius: 6rpx;
+  animation: twinkling 1s infinite ; 
+} 
+.animated{ 
+  animation-duration: 1s; 
+  animation-fill-mode: both 
+} 
+@keyframes twinkling{ 
+  0%{ 
+    opacity: 0; 
+  } 
+  100%{ 
+    opacity: 1; 
+  } 
+}
+
+/*键盘*/
+.keyboard{
+  width: 95%;
+  margin-left: 2.5%;
+  margin-top: 10rpx;
+  background: rgba(187, 137, 115, 0.116);
+  position: fixed;
+  border-radius: 20rpx;
+}
+
+/*键盘按键*/
+.keys{
+  float: left;
+  width: 33.3%;
+  height: 70px;
+  background-color: rgba(187, 137, 115, 0.918);
+  color:lavenderblush;
+  font-size: 50rpx;
+  text-align: center;
+  line-height: 120rpx;
+  border-radius: 20rpx;
+  border-right: 4px solid rgba(255, 255, 255, 0.548);
+  box-sizing: border-box;
+  border-bottom: 3px solid rgba(255, 255, 255, 0.548);
+}

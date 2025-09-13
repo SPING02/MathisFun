@@ -1,0 +1,103 @@
+/* pages/chargepractice/chargepractice.wxss */
+page{
+  background-color: #000000;
+}
+.text{
+  background-color: rgba(255, 255, 255, 0.925);
+  width: 85%;
+  padding: 35rpx;
+  /* text-align: center; */
+  border-radius: 10rpx;
+  margin-top: 10%;
+  margin-left: 3%; 
+  text-align: center;
+  font-size: 50rpx;
+  font-weight: bolder;
+  box-shadow: 2rpx 2rpx 12rpx 2rpx #79797925;
+}
+
+/*输入框*/
+.input_view{
+  width: 95%;
+  height: 30rpx;
+  background: rgba(255, 255, 255, 0.925);
+  margin: 25rpx auto; 
+  margin-top: 35rpx;
+  border-radius: 10rpx;
+  padding: 60rpx;
+  padding-bottom: 105rpx;
+  box-sizing: border-box;
+}
+/*白白色那个框框*/
+.input_box{
+  /* background: #ffc; */
+  display: flex;
+  padding: 20rpx 0;
+  height: 30rpx;
+  border-bottom: 1px solid #e0e0e0;
+}
+/*输入文字*/
+.content{
+  font-size: 60rpx;
+  line-height: 80%;
+  font-weight: bold;
+}
+/*光标*/
+.className{ 
+  width: 6rpx;
+  height: 190%;
+  background: #666;
+  border-radius: 6rpx;
+  animation: twinkling 1s infinite ; 
+} 
+.animated{ 
+  animation-duration: 1s; 
+  animation-fill-mode: both 
+} 
+@keyframes twinkling{ 
+  0%{ 
+    opacity: 0; 
+  } 
+  100%{ 
+    opacity: 1; 
+  } 
+}
+
+/*键盘*/
+.keyboard{
+  width: 95%;
+  margin-left: 2.5%;
+  margin-top: 10rpx;
+  background: rgba(255, 255, 255, 0.116);
+  position: flex;
+  border-radius: 20rpx;
+}
+
+/*键盘按键*/
+.keys{
+  float: left;
+  width: 33.3%;
+  height: 70px;
+  background-color: rgba(187, 137, 115, 0.918);
+  color:lavenderblush;
+  font-size: 50rpx;
+  text-align: center;
+  line-height: 120rpx;
+  border-radius: 20rpx;
+  border-right: 3px solid #eee;
+  box-sizing: border-box;
+  border-bottom: 3px solid #eee;
+}
+
+/*最上方显示设置*/
+.show{
+  display: flex;
+  justify-content:space-between;
+}
+
+.head-bg{
+  width: 748rpx;
+  height: 748rpx;
+  background-image: url('https://636c-cloud1-5g77rsxlce59b20c-1321527495.tcb.qcloud.la/back7.gif');
+  background-size: 100% 100%;
+}

@@ -1,0 +1,71 @@
+/* pages/about/about.wxss */
+page {
+  padding-top: 30rpx;
+  background-color: #ffffff;
+  padding-bottom: 0rpx;
+}
+
+.head-bg{
+  width: 748rpx;
+  height: 900rpx;
+  background-image: url('https://636c-cloud1-5g77rsxlce59b20c-1321527495.tcb.qcloud.la/back3.jpg');
+  background-size: 100% 100%;
+}
+
+.unit {
+  display: flex;
+  flex-direction: column;
+} 
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} 
+
+.text1{ /*标题*/
+  font-family: PingFang SC;
+  margin-bottom: 30rpx;
+  margin-left: 20rpx;
+  font-size:28rpx; 
+  line-height:80rpx;
+}
+
+.text2{/*内容*/
+  font-family: PingFang SC;
+  font-size: 24rpx;
+  color: rgb(71, 71, 71);
+  margin-bottom: 5rpx;
+}
+
+image{
+  width: 40rpx;
+  height: 40rpx;
+  margin-top: 20rpx;
+  margin-left: 10rpx;
+}
+
+.vshow{
+  display:block !important;
+}
+.vhide{
+  display:none !important;
+}
+.item-tit{
+  height:80rpx;
+  line-height:80rpx;
+  width: 95%;
+  margin-bottom: 5rpx;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 20rpx;
+  background-color: rgb(250, 250, 250);
+}
+.item-con{
+  background:rgb(245, 245, 245);
+  display:none;
+  width: 90%;
+  margin-bottom: 10rpx;
+  border-radius: 20rpx;
+  line-height:40rpx;
+  padding: 20rpx 20rpx 20rpx 20rpx;
+}

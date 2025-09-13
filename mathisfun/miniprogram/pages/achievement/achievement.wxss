@@ -1,0 +1,133 @@
+/* pages/achievement/achievement.wxss */
+
+page {
+  padding-top: 20rpx;
+  background-color: #e8faec;
+  padding-bottom: 28rpx;
+}
+
+.unit0{  /*上方*/
+  width: 90%;
+  display: flex;
+  flex-direction:column;
+  margin-bottom: 50rpx;
+  border-radius: 10rpx;
+}
+
+.unit1{  /*白框*/
+  width: 700rpx;
+  height: 165rpx;
+  display: flex;
+  flex-direction:row;
+  justify-content: space-evenly;
+  margin-bottom: 20rpx;
+  border-radius: 10rpx;
+  background-color: rgb(255, 255, 255);
+  -webkit-filter: drop-shadow(4rpx 4rpx 4rpx rgba(0,0,0,.5));
+  filter: drop-shadow(4rpx 4rpx 4rpx rgba(0,0,0,.5));
+}
+
+.image1{ /*图标*/
+  width: 30rpx;
+  height: 30rpx;
+  margin-top: 8rpx;
+  margin-right: 5rpx;
+  margin-left: 5rpx;
+}
+
+.unit2{ /*左右组件*/
+  display: flex;
+  flex-direction:row;
+  margin-top: 10rpx;
+  margin-bottom: 10rpx;
+}
+
+
+.unit3{ /*成就数量*/
+  display: flex;
+  flex-direction:row;
+  padding-left: 30rpx;
+  padding-top: 5rpx;
+  margin-top: 10rpx;
+  margin-bottom: 40rpx;
+  margin-left: 30rpx;
+  width: 100rpx;
+  height: 45rpx;
+  border-radius: 20rpx;
+  background-color: #c8d8cc;
+}
+
+.text1{ /*成就图鉴*/
+  font-size: 60rpx;
+  margin-top: 30rpx;
+  margin-left: 15rpx;
+  font-weight: bolder;
+  color:rgb(68, 68, 68);
+}
+
+.text2{ /*成就数量*/
+  font-size: 30rpx;
+  color:rgb(68, 68, 68);
+  margin-right: 20rpx;
+}
+
+.image2{ /*成就图标*/
+  width: 75rpx;
+  height: 75rpx;
+  margin-top: 30rpx;
+  margin-left: 15rpx;
+}
+
+
+.text3{ /*成就名称*/
+  font-size: 30rpx;
+  margin-top: 45rpx;
+  margin-left: 15rpx;
+  font-weight: bolder;
+  color:rgb(119, 119, 119);
+  width: 20%;
+  height: 100rpx;
+}
+
+.text4{ /*成就内容*/
+  font-size: 30rpx;
+  margin-top: 45rpx; 
+  margin-left: 15rpx;
+  color:rgb(119, 119, 119);
+  width: 40%;
+  height: 100rpx;
+}
+
+#unit4{  /*灰框*/
+  width: 25%;
+  height: 114rpx;
+  margin-top: 30rpx;
+  margin-right: 20rpx;
+  display: flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items: center;
+  border-radius: 10rpx;
+  background-color: rgb(21, 175, 85);
+  /* background-color: rgb(204, 204, 204); */
+}
+
+.text5{ /*获得奖励*/
+  font-size: 30rpx;
+  font-weight: bolder;
+  white-space: nowrap;
+  color:rgb(255, 255, 255);
+  margin-right: 3rpx;
+  margin-left: 3rpx;
+}
+
+.button-hover{
+  background-color: rgb(11, 146, 67)!important;
+  position: relative !important;
+  left: 1rpx !important;
+  top: 1rpx !important;
+}
+
+button[disabled] {
+  background-color: rgb(204, 204, 204) !important;
+}

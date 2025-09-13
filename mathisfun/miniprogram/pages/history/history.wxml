@@ -1,0 +1,30 @@
+<!--pages/history/history.wxml-->
+<view class="container">
+
+  <view class="unit0">
+    <view class="unit2">
+      <text class="text1">练习历史</text>
+    </view>
+  </view>
+
+  <block wx:if="{{!history}}">
+      <view style="display: flex;align-items: center;justify-content: center;">
+        <text style="margin-top: 30rpx;white-space: nowrap;">暂无练习记录，快去练习吧~</text>
+      </view>
+  </block>
+
+  <view wx:for="{{history}}" wx:for-index="index" wx:for-item="item" data-id="{{item._id}}" bindtap="handleItemClick">
+    <button id="unit1" hover-class="button-hover">
+
+      <view class="unit2">
+        <text class="text2">{{item.type}} {{item.grade}}</text>
+        <text class="text3">答对{{item.num_co}}题 用时{{item.time_use}}</text>
+        <text class="text3">练习日期：{{item.time_re}}</text>
+      </view>
+
+      <image src="images/arrow.png" class="image1"></image>
+    </button>
+  </view>
+
+
+</view>

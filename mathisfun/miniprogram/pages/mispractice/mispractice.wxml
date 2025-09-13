@@ -1,0 +1,28 @@
+<!--pages/practise/practise.wxml-->
+
+<view class="head-bg">
+  <text style="margin-left: 3%;">{{current}}/{{prenum}}</text>
+  <!--题目-->
+  <view>
+    <view class="text">
+      <text>{{currentProblem}}?</text>
+    </view>
+  </view>
+  <!--答案输入框-->
+  <view class='input_view'>
+      <view class='input_box'>
+        <text class='content'>{{content}}</text>
+        <view class='className'></view>
+      </view>
+  </view>
+  <!--键盘-->
+  <view class='keyboard'>
+      <view class='key_box'>
+          <text class='keys {{index%3==0&&"border0"}} {{(index==9||index==11)}}' wx:for='{{KeyboardKeys}}' wx:key='this' catchtap='keyTap' data-keys='{{item}}'>{{item}}</text>
+      </view>
+  </view>
+  <!--确认-->
+  <view>
+    <button style="size:mini; margin-top:85%; background-color: rgb(83, 133, 83);color: whitesmoke;font-size: 40rpx;" bindtap="submit">确认</button>
+  </view>
+</view>

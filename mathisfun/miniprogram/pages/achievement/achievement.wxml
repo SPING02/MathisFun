@@ -1,0 +1,45 @@
+<!--pages/achievement/achievement.wxml-->
+<view class="container">
+
+  <view class="unit0">
+  
+    <view class="unit2">
+      <text class="text1">成就图鉴</text>
+      <image src="images/achv_1.png" class="image2"></image>
+    </view>
+    
+    <view class="unit3">
+      <image src="images/achv_2.png" class="image1"></image>
+      <text class="text2">{{totalAchievements}}</text>
+    </view>
+    
+  </view>
+
+  <view wx:for="{{list}}" wx:for-index="index1" wx:for-item="item1">
+      <!-- 用 block 标签包装每一行 -->
+      <block wx:for="{{if}}" wx:for-index="index2" wx:for-item="item2">
+        <!-- 只在同一序列时展示 -->
+        <view wx:if="{{index1 == index2}}">
+          <view class="unit1">
+            <text class="text3">{{item1.name}}</text>
+            <text class="text4">{{item1.content}}</text>
+            <button id="unit4" hover-class="button-hover" disabled="{{item2}}"  data-id="{{index2}}" bindtap="handleItemClick">
+              <text class="text5">获得奖励</text>
+              <view class="unit2">
+                <image src="images/point_1.png" class="image1"></image>
+                <text class="text5">40</text>
+                <image src="images/achv_2.png" class="image1"></image>
+                <text class="text5">1</text>
+              </view>      
+            </button>
+          </view>
+        </view>
+      </block>
+    </view>
+
+  
+
+
+  
+
+</view>

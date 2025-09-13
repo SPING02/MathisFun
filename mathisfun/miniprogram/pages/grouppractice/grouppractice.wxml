@@ -1,0 +1,34 @@
+<!--pages/grouppractice/grouppractice.wxml-->
+<view class="head-bg">
+<view class="container">
+  <text style="font-weight: bolder;font-size: 40rpx;margin-top: 40rpx;">房间号：{{newInviteCode}}</text>
+  <view class="user1Info">
+    <view style="width:60%; margin-left: 5%;">
+      <image class="circle" src="{{userInfo.avatarUrl}}"/>
+      <text class="textuser">\n{{userInfo.nickName}}</text>
+    </view>
+    <view style="width:55%">
+      <button bindtap="user1Ready">准备</button>
+    </view>
+  </view><!--user1Info-->
+  <view >
+      <view class="user2Info"  wx:if="{{userInfo2}}"> <!--如果已邀请&&被邀请者已进入-->
+        <view style="width:65%;">
+          <button bindtap="user2Ready">准备</button>
+        </view>
+        <view style="width:60%; margin-left: 5%;">
+          <image class="circle" src="{{userInfo2.avatarUrl}}"/>
+          <text class="textuser">\n{{userInfo2.nickName}}</text>
+        </view>
+        
+    </view>
+    <view class="user2Info" wx:else><!--如果还未邀请-->
+      <button bindtap="yaq" open-type="share">点击邀请好友</button>
+    </view>
+  </view><!--user2Info-->
+  
+  <button class="btncontainer" bindtap="startGame" disabled="{{!bothReady}}">开始游戏</button><!---->
+
+</view><!--container-->
+</view>
+  

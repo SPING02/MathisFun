@@ -1,0 +1,29 @@
+/* pages/guide/guide.wxss */
+page {
+  padding-top: 30rpx;
+  background-color: #e7e7e7;
+  padding-bottom: 0rpx;
+  
+}
+
+.unit {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  
+} 
+
+.text1{ /*标题*/
+  font-family: PingFang SC;
+  font-size: 28rpx;
+  font-weight: bold;
+  margin-top: 30rpx;
+  margin-bottom: 30rpx;
+}
+
+.text2{/*内容*/
+  font-family: PingFang SC;
+  font-size: 26rpx;
+  color: rgb(71, 71, 71);
+  margin-bottom: 5rpx;
+}

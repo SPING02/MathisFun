@@ -1,0 +1,76 @@
+<!--pages/about/about.wxml-->
+<!--项目开源地址 分享给好友 服务隐私及数据提示 服务声明 -->
+
+<view class="head-bg">
+  <view class="unit">
+    <view class="item">
+      <view class="item-tit" data-index="0" bindtap="bindViewTap" style="background-color: rgb(255, 205, 205);">
+        <text class="text1">项目开源地址</text> 
+        <image src="images/arrow.png" style="transition:transform 0.3s;transform:rotate({{statusArr[0]?'90':'0'}}deg);margin-right: 30rpx;"/>
+      </view>
+      
+      <view class="item-con {{statusArr[0] ? 'vshow' : 'vhide'}}" style="background-color: rgb(255, 238, 238);">
+        <text class="text2">我们的项目已经开源发布在gitee网站上，项目网址为https://gitee.com/wutongyu233/mathisfun</text>
+      </view>     
+    </view>
+
+    <view class="item">
+      <view class="item-tit" data-index="1" bindtap="bindViewTap" style="background-color: rgb(255, 233, 205);">
+        <text class="text1">功能服务</text>
+        <image src="images/arrow.png" style="transition:transform 0.3s;transform:rotate({{statusArr[1]?'90':'0'}}deg);margin-right: 30rpx;"/>
+      </view>
+      <view class="item-con {{statusArr[1] ? 'vshow' : 'vhide'}}" style="background-color: rgb(255, 247, 238);">
+        <text class="text2">MathisFun是一款专为小学生设计的数学学习应用程序，旨在提供一个互动和有趣的学习平台，使数学学习成为一种愉快的体验。不仅可以提高数学技能，还可以建立自信，让小学生爱上数学。无论你是一名小学生还是一个家长，MathisFun都提供了丰富的功能，帮助你轻松学习数学。
+        快使用MathisFun，开始你的数学学习之旅吧！
+        </text>
+      </view>     
+    </view>
+
+    <view class="item">
+      <view class="item-tit" data-index="2" bindtap="bindViewTap" style="background-color: rgb(242, 255, 205);">
+        <text class="text1">服务隐私及数据提示</text>
+        <image src="images/arrow.png" style="transition:transform 0.3s;transform:rotate({{statusArr[2]?'90':'0'}}deg);margin-right: 30rpx;"/>
+      </view>
+      <view class="item-con  {{statusArr[2] ? 'vshow' : 'vhide'}}" style="background-color: rgb(250, 255, 238);">
+        <text class="text2">1. 数据收集与使用
+当您使用本小程序时，我们可能会收集和使用一些个人信息，如您的姓名或昵称，以便为您提供个性化学习建议。这些信息将仅在小程序内部使用，不会与第三方分享。
+2. 数据保护
+我们将采取适当的安全措施来保护您的个人信息，以防止未经授权的访问、使用或泄露。
+3. 学习数据
+我们可能会记录和分析您的学习数据，以提供更好的学习体验和学习建议。这些数据仅用于改进学习体验，不会用于其他用途。
+4. 学习建议
+我们会为您提供口算练习建议，以帮助您提高数学技能。这些建议是基于您的学习数据生成的，以便更好地满足您的学习需求。
+5. 家长同意
+如果您是未成年人，我们要求您的家长或法定监护人同意您使用本小程序。
+6. 隐私权利
+您有权访问、更正、删除或限制您的个人信息的使用，以及撤回您的同意。如果您需要行使这些权利，请联系我们。
+7. Cookie和数据分析
+我们可能会使用Cookie和类似技术来提高用户体验。同时，我们可能会使用第三方分析工具来分析学习行为，以提供更好的学习建议。
+8. 隐私政策更新
+我们保留根据法律法规的要求和自身政策的需要对隐私政策进行更新和修改的权利。
+</text>
+      </view>     
+    </view>
+
+    <view class="item">
+      <view class="item-tit" data-index="3" bindtap="bindViewTap" style="background-color: rgb(205, 255, 212);">
+        <text class="text1">服务声明</text>
+        <image src="images/arrow.png" style="transition:transform 0.3s;transform:rotate({{statusArr[3]?'90':'0'}}deg);margin-right: 30rpx;"/>
+      </view>
+      <view class="item-con {{statusArr[3] ? 'vshow' : 'vhide'}}" style="background-color: rgb(235, 255, 238);">
+        <text class="text2">欢迎使用Math is Fun小程序！本服务声明旨在帮助您了解我们提供的服务以及使用本小程序的规则。在使用本小程序之前，请务必阅读并理解以下内容：
+
+1. 服务内容
+Math is Fun小程序旨在帮助小学生提高口算技能。我们提供口算练习、学习建议和挑战模式等服务，以帮助用户更好地学习数学。
+2. 用户责任
+用户需确保提供的个人信息准确和完整。
+用户需要遵守我们的使用规则，不得滥用本小程序或干扰其他用户的正常使用。
+3. 服务变更和终止
+我们保留随时修改、暂停或终止本小程序的权利，但会提前通知用户。
+4. 联系我们
+如果您对本小程序的服务声明或其他事宜有任何疑问或需要进一步信息，请通过以下方式联系我们：13349928469。
+</text>
+      </view>    
+    </view> 
+  </view>
+</view>

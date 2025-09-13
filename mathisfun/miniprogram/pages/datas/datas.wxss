@@ -1,0 +1,66 @@
+/* pages/datas/datas.wxss */
+
+page {
+  background-color: #ffffff;
+  padding-bottom: 28rpx;
+  /* filter: blur(10rpx); */
+}
+
+
+.head-bg{
+  width: 750rpx;
+  height: 1540rpx;
+  background-image: url('https://636c-cloud1-5g77rsxlce59b20c-1321527495.tcb.qcloud.la/back4.jpg');
+  background-size: 100% 100%;
+}
+
+.unit0{  /*上方*/
+  width: 90%;
+  display: flex;
+  flex-direction:column;
+  margin-top: 30rpx;
+  margin-bottom: 80rpx;
+  border-radius: 10rpx;
+  font-size: 50rpx;
+  font-weight: bolder;
+}
+
+.unit1{
+  display: flex;
+  flex-direction:column;
+  text-align: left;
+  
+}
+
+.unit2{  /*框*/
+  width: 700rpx;
+  display: flex;
+  flex-direction:column;
+  text-align: left;
+  margin-bottom: 60rpx;
+  padding-left: 20rpx;
+  padding-top: 10rpx;
+  padding-bottom: 20rpx;
+  border-radius: 10rpx;
+  /* background-color: rgba(241, 255, 244, 0.8);
+  border: 6rpx solid rgb(65, 65, 65); */
+  font-size: 30rpx;
+  line-height: 55rpx;
+}
+
+.unit3{  /*框*/
+  width: 700rpx;
+  height: 400rpx;
+  display: flex;
+  flex-direction:column;
+  text-align: left;
+  margin-bottom: 60rpx;
+  padding-left: 20rpx;
+  padding-top: 10rpx;
+  padding-bottom: 20rpx;
+  border-radius: 10rpx;
+  background-color: rgba(233, 233, 233, 0.7);
+  border: 6rpx solid rgb(65, 65, 65);
+  font-size: 30rpx;
+  line-height: 60rpx;
+}

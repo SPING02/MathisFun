@@ -1,0 +1,121 @@
+/* pages/point/point.wxss */
+page {
+  padding-top: 35rpx;
+  background-color: #e7e7e7;
+  padding-bottom: 28rpx;
+  
+}
+
+.unit1{  /*白框*/
+  width: 90%;
+  display: flex;
+  flex-direction:column;
+  margin-bottom: 50rpx;
+  border-radius: 10rpx;
+  background-color: rgb(255, 255, 255);
+  -webkit-filter: drop-shadow(4rpx 4rpx 4rpx rgba(0,0,0,.5));
+  filter: drop-shadow(4rpx 4rpx 4rpx rgba(0,0,0,.5));
+}
+
+.unit2{ /*积分显示设置*/
+  display: flex;
+  margin: 35rpx 45rpx 10rpx;
+}
+
+.unit3{  /*灰框*/
+  width: 90%;
+  margin-left: 5%;
+  display: flex;
+  flex-direction: row; 
+  justify-content:space-around;
+  margin-bottom: 30rpx;
+  border-radius: 10rpx;
+  background-color: #e7e7e7;
+}
+
+.unit8{ /*设置左右*/
+  display: flex;
+  flex-direction:row;
+  justify-content: space-between;
+}
+.unit9{ /*设置上下*/
+  display: flex;
+  flex-direction:column;
+}
+
+.unit4{ /*积分明细设置*/
+  display: flex;
+  width: 90%;
+  flex-direction:column;
+}
+
+.unit5{ /*一次明细*/
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30rpx;
+
+}
+.unit6{ /*一次明细*/
+  display: flex;
+  flex-direction:column;
+}
+
+.image1{ /*积分图标*/
+  width: 35rpx;
+  height: 35rpx;
+  margin: 5rpx 10rpx 0;
+}
+
+.text1{ /*当前积分*/
+  font-family: PingFang SC;
+  font-size: 31rpx;
+}
+
+.text2{ /*积分数字*/
+  font-family:sans-serif;
+  font-size: 85rpx;
+  color: rgb(240, 123, 40);
+  margin: 0rpx 60rpx 30rpx;
+  font-weight: bold;
+}
+
+.text3{ /*介绍*/
+  font-family: PingFang SC;
+  font-size: 28rpx;
+  margin: 26rpx 40rpx 26rpx 40rpx;
+}
+
+.text4{ /*查看攻略*/
+  font-family:PingFang SC;
+  font-size: 28rpx;
+  color: rgb(255, 255, 255);
+  line-height: 240%;
+  border-radius: 10rpx;
+  white-space: nowrap;
+  margin: 26rpx 40rpx 26rpx 40rpx;
+  background-color:rgb(240, 123, 40);
+}
+
+.text5{ /*积分记录*/
+  font-family: PingFang SC;
+  font-size: 34rpx;
+  font-weight: bold;
+  margin-bottom: 40rpx;
+}
+
+.text6{/*明细*/
+  font-family: PingFang SC;
+  font-size: 24rpx;
+}
+
+.text7{/*时间*/
+  font-family: PingFang SC;
+  font-size:27rpx;
+  color: rgb(85, 85, 85);
+}
+
+.text8{/*分数*/
+  font-family: PingFang SC;
+  font-size:24rpx;
+  margin-top: 10rpx;
+}

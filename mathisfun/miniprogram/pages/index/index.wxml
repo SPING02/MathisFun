@@ -1,0 +1,33 @@
+<!--index.wxml-->
+
+<view class="head-bg">
+  <view class="container">
+  
+    <view class="allbtn">
+
+      <block wx:if="{{!userInfo}}">
+        <view class="circle" bindtap="login"></view>
+        <text class="textuser" bindtap="login">点击登录</text>
+      </block>
+      <block wx:else>
+        <image src="{{userInfo.avatarUrl}}" class="circle"></image>
+        <text class="textuser">{{userInfo.nickName}}，欢迎回来~</text>  
+      </block>
+      
+    </view>
+
+    <view class="allbtn">
+      <image src="images/home_1.png" class="img" bind:tap="gotodaypractice"></image>
+      <image src="images/home_2.png" class="img" bind:tap="gotohurdle"></image>
+    </view>
+
+    <view class="allbtn">
+      <image src="images/home_3.png" class="img" bind:tap="gotomistakes"></image>
+      <image src="images/home_4.png" class="img" bind:tap="gotogrouppractice"></image>
+    </view>
+
+  
+  </view>
+</view>
+
+

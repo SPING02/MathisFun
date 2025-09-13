@@ -1,0 +1,49 @@
+<!--pages/groupresult/groupresult.wxml-->
+<view class="head-bg">
+<view wx:if="{{score == 60 && time ==59}}">
+  <text class="title">旗鼓相当！</text>
+</view>
+<view wx:else>
+  <view class="title">恭喜</view>
+  <view class="title" wx:if="{{score>60 || (score==60&&time<59)}}">{{userInfo.nickName}}</view>
+  <view class="title" wx:else>水中的鱼</view>
+  <view class="title">获胜！</view>
+</view>
+<view class="user1Info">
+  <view style="width:60%; margin-left: 5%;">
+    <image class="circle" src="{{userInfo.avatarUrl}}"/>
+    <text class="textuser">\n{{userInfo.nickName}}\n得分：{{score}}分\n用时：{{time}}</text>
+  </view>
+</view><!--user1Info-->
+
+<view class="user2Info">
+  <view style="width:60%; margin-left: 5%;">
+    <image class="circle" src="https://c-ssl.duitang.com/uploads/item/201904/22/20190422011520_dpash.thumb.1000_0.jpg"/>
+    <text class="textuser">\n水里的鱼\n得分：60分\n用时：59秒</text>
+  </view>
+</view><!--user2Info-->
+</view>
+
+
+  <!--
+  <view class="text">
+    <view wx:for="{{total}}" wx:for-index="index1" wx:for-item="item1">
+      <!-- 用 block 标签包装每一行 -/->
+      <block wx:for="{{ifcorrect}}" wx:for-index="index2" wx:for-item="item2">
+        <!-- 只在同一序列时展示 -/->
+        <view wx:if="{{index1 == index2}}">
+          <text>{{item1}}</text>
+          <image wx:if="{{item2}}" style="width:20px; height:20px" src="../../images/right.png"></image>
+          <image wx:else style="width:20px; height:20px" src="../../images/no.png"></image>
+        </view>
+      </block>
+    </view>
+
+
+  </view>
+  <view class="list-title">
+    <view>坚持就是胜利！</view>
+    <!-- <button size="mini" class="btn" bindtap="goback">返回</button> -/->
+   
+  </view>
+  -->

@@ -1,0 +1,50 @@
+<!--pages/datas/datas.wxml-->
+<view class="head-bg">
+  <view class="container">
+
+    <view class="unit0">
+      <text>★ 数据报告 ☛</text>
+    </view>
+
+    <view class="unit2">
+      <text>你在每日练习中，一共练习了</text>
+      <view><text style="color: rgb(219, 0, 0); font-size: 38rpx; font-weight: bolder;">{{totalNumbers}}</text><text> 道题目</text></view>
+      
+      <text>是否达到你的期望呢？</text>
+    </view>
+
+    <view class="unit2">
+      <text>你的总正确率为</text>
+      <text style="color: rgb(219, 0, 0); font-size: 38rpx; font-weight: bolder;">{{accuracy}}</text>
+      <text>还要继续加油哦~</text>
+    </view>
+
+    <view class="unit2">
+      <text>你的总练习时长为</text>
+      <text style="color: rgb(219, 0, 0); font-size: 38rpx; font-weight: bolder;">{{totalTimes}}</text>
+      <view><text>平均每道题答题时间 </text> <text style="color: rgb(219, 0, 0); font-size: 38rpx; font-weight: bolder;">{{evenlyTime}}</text></view>
+      
+      <text>继续保持！</text>
+    </view>
+
+    <view class="unit3">
+      <text style="font-weight: bolder;font-size: 40rpx; margin-bottom: 15rpx;color: rgb(51, 64, 138);">量化分析</text>
+      <block wx:if="{{totalNumbers < 1000}}">
+        <text>数据统计中……</text>
+        <text>  </text>
+        <text style="color: rgb(92, 92, 92);">还在苦恼刷很多题，成绩仍然没有提升吗？当练习题目大于1000道后，消耗5000积分，将解锁个人成绩分析，整体情况、具体问题，高难点、易错点，直观明了，为你量身定做！</text>
+      </block>
+      <block wx:else>
+        <view><text>你在口算上，</text><text style="font-weight:bolder;">总体等级</text><text>为：</text><text style="color: rgb(51, 64, 138);font-weight:bolder;">A</text></view>
+        <view><text>你在练习</text><text style="color: rgb(51, 64, 138);font-weight:bolder;">二年级乘法</text><text>时，正确率最低，建议在此方面可以多做一些练习</text></view>
+        <view><text>你的</text><text style="font-weight:bolder;">做题速度</text><text>为</text><text style="color: rgb(51, 64, 138);font-weight:bolder;">正常水平</text><text>，继续保持哦</text></view>
+        <view><text>你的</text><text style="color: rgb(51, 64, 138);font-weight:bolder;">易错点</text><text>有：加减混合 二位数乘法 连减</text></view>
+        
+      </block>
+    
+    </view>
+
+
+
+</view>
+</view>
